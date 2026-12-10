@@ -4,4 +4,22 @@ source "$DOTFILES_ROOT/print_helper"
 source "$DOTFILES_ROOT/helpers"
 
 info "Updating opencode package"
+
+upgrade_opencode() {
+  if is_macos; then
+    if brew list anomalyco/tap/opencode-v2 &>/dev/null; then
+      brew upgrade anomalyco/tap/opencode-v2
+    else
+      brew install anomalyco/tap/opencode-v2
+    fi
+  else
+    if command_exists opencode; then
+      opencode upgrade
+    else
+      "$(current_dir)/install"
+    fi
+  fi
+}
+
+run_required_step "Upgrading OpenCode binary" upgrade_opencode
 run_required_step "Linking profile OpenCode config" "$(current_dir)/link-config"
