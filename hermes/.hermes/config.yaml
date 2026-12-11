@@ -46,7 +46,7 @@ _config_version: 51
 #   model: anthropic/claude-sonnet-4
 agent:
   max_turns: 150
-  reasoning_effort: high
+  reasoning_effort: xhigh
 model:
   default: muse-spark-1.3-contributor
   provider: opencode-go
