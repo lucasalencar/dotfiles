@@ -46,7 +46,7 @@ _config_version: 51
 #   model: anthropic/claude-sonnet-4
 agent:
   max_turns: 150
-  reasoning_effort: xhigh
+  reasoning_effort: max
 model:
   default: muse-ember-1.1
   provider: opencode-go
