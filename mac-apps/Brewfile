@@ -53,9 +53,5 @@ if OS.mac?
 
     # Kubernetes
     brew 'k9s'
-
-    # Atlassian
-    tap 'atlassian/homebrew-acli'
-    brew 'acli'
   end
 end
