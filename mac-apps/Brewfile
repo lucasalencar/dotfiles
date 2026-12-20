@@ -26,7 +26,8 @@ if OS.mac?
 
   if ENV['DOTFILES_PROFILE'] == 'mac-personal'
     # Personal apps
-    cask 'zen'
+    cask 'zen' # Arc alternative but Firefox
+    cask 'ardia' # Arc + Dia browser copy
     cask 'whatsapp'
     cask 'telegram'
     cask 'vlc'
